@@ -1,0 +1,15 @@
+
+function replaceDigits(s) {
+    let result = "";
+    for (let i = 0; i < s.length; i++) {
+        if (i % 2 === 0 ) {
+            result += s[i];
+        } else {
+            result += String.fromCharCode(s.charCodeAt(i -1) + Number(s[i]));
+        }
+    }
+
+    return result;
+};
+
+console.log(replaceDigits("a1c1e1"));
